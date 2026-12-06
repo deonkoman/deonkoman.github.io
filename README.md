@@ -1,2 +1,1 @@
-# deonkoman.github.io
-Portfolio site
+I'm Deon Koman.
