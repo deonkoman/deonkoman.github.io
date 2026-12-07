@@ -47,13 +47,17 @@ One of the challenges late into development was how dying felt anticlimactic and
 ![Vox Photo 1](./media/vox_01.PNG)
 ![Vox Photo 2](./media/vox_02.PNG)
 
-Github Repository (library)
+[Github Repository (library)](https://github.com/deonkoman/libvox/)
 
-Github Repository (example program)
+[Github Repository (example program)](https://github.com/deonkoman/vox-example/)
 
-Exeample program binary
+[Example program binary](https://github.com/deonkoman/vox-example/releases/)
 
 This was a research project for creating a library that creates a mesh from a 3D Signed Distance Field (SDF) using voxels, that preserves smooth surfaces and sharp details using a method known as Dual Contouring. The intention was for it to work for games with fully destructible terrain and to it be real time, but due to time limitations I wasn't able to get it to what I envisioned and is quite slow as a result. What's here though could easily be expanded to use multithreading or compute shaders, but that was out of the scope given the time we had.
+
+The example program uses my OpenGL program from our computer graphics unit as a base.
+
+*Note: Despite the name "openGL-Slop" on the Window, this was **not** vibecoded. No form of generative AI is used in any of these listed projects.*
 
 ---
 
@@ -78,6 +82,6 @@ Github Repository
 Exeample program binary
 
 
-*Note: Despite the name "PhysicsSlop" internally, this is **not** vibecoded. No form of generative AI is used in any of these listed projects.*
+*Note: Despite the name "PhysicsSlop" internally, this was **not** vibecoded. No form of generative AI is used in any of these listed projects.*
 
 # External Links
