@@ -1,4 +1,4 @@
-I'm **Deon Koman**, a game programmer focusing on custom game engines in C++ and Unreal Engine.
+I'm **Deon Koman**, an Melbourne-based game programmer focusing on custom game engines in C++ and Unreal Engine 5 with an Advanced Diploma of game programming at AIE (Academy of Interactive Entertainment).
 
 ### Key Skills
 - C++
@@ -8,6 +8,11 @@ I'm **Deon Koman**, a game programmer focusing on custom game engines in C++ and
 - Visual Studio
 - JetBrains Rider
 - GameMaker
+
+### Qualifications
+- Diploma of Screen and Media
+- Diploma of Information Technology
+- Advanced Diploma of Professional Game Development (specialising in Game Programming)
 
 # Projects I've worked on
 
@@ -94,3 +99,8 @@ This is an unofficial homebrew Playstation Vita port of the [Touhou Koumakyou ~ 
 This is a 2D physics simulation for our physics assessment. It features spheres, cubes, and complex polygons using the Separating Axis Theorem (SAT). SAT was not a requirement for the task but I wanted to push myself. Unfortunately there's no rotation but otherwise it's pretty solid.
 
 *Note: Despite the name "PhysicsSlop" internally, this was **not** vibecoded. No form of generative AI is used in any of these listed projects.*
+
+## Contact Information
+- Email: deon.koman@gmail.com
+- GitHub: https://www.github.com/deonkoman
+- LinkedIn: https://www.linkedin.com/in/deon-koman-801799379/
