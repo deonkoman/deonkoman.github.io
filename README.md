@@ -57,13 +57,15 @@ This was a research project for creating a library that creates a mesh from a 3D
 
 The example program uses my OpenGL program from our computer graphics unit as a base.
 
-*Note: Despite the name "openGL-Slop" on the Window, this was **not** vibecoded. No form of generative AI is used in any of these listed projects.*
+*Note: Despite the name "openGL-Slop" on the window, this was **not** vibecoded. No form of generative AI is used in any of these listed projects.*
 
 ---
 
 ### Touhou Koumakyou Playstation Vita port (Unofficial)
 
-![Touhou Koumakyou Vita Photo 1](./media/th06-vita.png)
+![Touhou Koumakyou Vita Photo 1](./media/th06-vita_01.webp)
+![Touhou Koumakyou Vita Photo 2](./media/th06-vita_02.webp)
+![Touhou Koumakyou Vita Photo 3](./media/th06-vita_03.webp)
 
 [Github Repository](https://github.com/deonkoman/th06-vita/)
 
