@@ -36,7 +36,7 @@ As one of the programmers, I focused on implementing the **extending plant enemy
 
 A Toy's Curse is a singleplayer arena FPS made in Unreal Engine 5 as our first year project. Inside a toybox, you play as a stuffed teddy bear fighting through waves of harder and harder toys, of which have been forgotten to time.
 
-I focused on designing and writitng the underlying architecture for the game, including the player logic, weapon system, and AI system in C++. I designed these systems to be easily worked with within blueprints for designers to quickly iterate upon.
+I focused on designing and writing the underlying architecture for the game, including the player logic, weapon system, and AI system in C++. I designed these systems to be easily worked with within blueprints for designers to quickly iterate upon.
 
 One of the challenges late into development was how dying felt anticlimactic and confusing due to the game over screen displaying immediately after dying, not knowing what killed you. The player death logic was simple but relied on the player actor being destroyed, so I was concerned that there wouldn't be time to implement it. Fortunately, I got the new death sequence implemented within a day, which not only made the game feel much better but also boosted my confidence.
 
