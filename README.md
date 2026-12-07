@@ -73,15 +73,14 @@ This is an unofficial homebrew Playstation Vita port of the [Touhou Koumakyou ~ 
 
 ---
 
-### 2D physics engine
+### 2D Physics Engine
 
-[insert pics here]
+![2D Physics Photo 1](./media/physics_01.PNG)
 
-Github Repository
+[Github Repository](https://github.com/deonkoman/2DPhysicsEngine/)
 
-Exeample program binary
+[Example program binary](https://github.com/deonkoman/2DPhysicsEngine/releases/)
 
+This is a 2D physics simulation for our physics assessment. It features spheres, cubes, and complex polygons using the Separating Axis Theorem (SAT). SAT was not a requirement for the task but I wanted to push myself. Unfortunately there's no rotation but otherwise it's pretty solid.
 
 *Note: Despite the name "PhysicsSlop" internally, this was **not** vibecoded. No form of generative AI is used in any of these listed projects.*
-
-# External Links
