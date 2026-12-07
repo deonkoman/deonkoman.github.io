@@ -100,6 +100,8 @@ This is a 2D physics simulation for our physics assessment. It features spheres,
 
 *Note: Despite the name "PhysicsSlop" internally, this was **not** vibecoded. No form of generative AI is used in any of these listed projects.*
 
+---
+
 ## Contact Information
 - Email: deon.koman@gmail.com
 - GitHub: https://www.github.com/deonkoman
