@@ -15,19 +15,30 @@ I'm **Deon Koman**, a game programmer focusing on custom game engines in C++ and
 
 ### One-Man Protocol (Second year project)
 
-[insert pics here]
+![One-Man Protocol Photo 1](./media/omp_01.jpg)
+![One-Man Protocol Photo 2](./media/omp_02.jpg)
+![One-Man Protocol Photo 3](./media/omp_03.jpg)
 
 [itch.io page and download](https://twuffle.itch.io/one-man-protocol)
 
-One-Man Protocol is a singleplayer FPS game made in Unreal Engine 5 made as our final project for our course. As one of the programmers, I focused on implementing the **extending plant enemy and fire propogation system**. The plant enemy uses a **custom C++ voxel-based pathfinding volume using A***, with integration within the editor to allow for a streamlined workflow for level designers, and the fire propogation system coinsides with a **specilised actor-pooling system.**
+One-Man Protocol is a singleplayer FPS game made in Unreal Engine 5 made as our final project for our course. The game is set in an abandonded facility corrupted by evil plant life, and the layer must take down robots and make way through the facility to shut down the generators the plant life are feasting on.
+
+As one of the programmers, I focused on implementing the **extending plant enemy and fire propogation system**. The plant enemy uses a **custom C++ voxel-based pathfinding volume using A***, with integration within the editor to allow for a streamlined workflow for level designers, and the fire propogation system coinsides with a **specialised actor-pooling system.**
 
 ---
 
 ### A Toys Curse (First year project)
 
-[insert pics here]
+![A Toy's Curse Photo 1](./media/toys-curse_01.png)
+![A Toy's Curse Photo 2](./media/toys-curse_02.png)
 
-itch.io page and download
+[itch.io page and download](https://siigulgames.itch.io/a-toys-curse)
+
+A Toy's Curse is a singleplayer arena FPS made in Unreal Engine 5 as our first year project. Inside a toybox, you play as a stuffed teddy bear fighting through waves of harder and harder toys, of which have been forgotten to time.
+
+I focused on designing and writitng the underlying architecture for the game, including the player logic, weapon system, and AI system in C++. I designed these systems to be easily worked with within blueprints for designers to quickly iterate upon.
+
+One of the challenges late into development was how dying felt anticlimactic and confusing due to the game over screen displaying immediately after dying. 
 
 ---
 
@@ -45,7 +56,7 @@ Exeample program binary
 
 ### Touhou Koumakyou Playstation Vita port (Unofficial)
 
-[insert pics here]
+![Touhou Koumakyou Vita Photo 1](./media/th06-vita.png)
 
 [Github Repository](https://github.com/deonkoman/th06-vita/releases/)
 
