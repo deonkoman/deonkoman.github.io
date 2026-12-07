@@ -65,7 +65,7 @@ The example program uses my OpenGL program from our computer graphics unit as a 
 
 ![Touhou Koumakyou Vita Photo 1](./media/th06-vita.png)
 
-[Github Repository](https://github.com/deonkoman/th06-vita/releases/)
+[Github Repository](https://github.com/deonkoman/th06-vita/)
 
 [Download](https://github.com/deonkoman/th06-vita/releases/)
 
