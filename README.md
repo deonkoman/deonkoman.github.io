@@ -38,19 +38,22 @@ A Toy's Curse is a singleplayer arena FPS made in Unreal Engine 5 as our first y
 
 I focused on designing and writitng the underlying architecture for the game, including the player logic, weapon system, and AI system in C++. I designed these systems to be easily worked with within blueprints for designers to quickly iterate upon.
 
-One of the challenges late into development was how dying felt anticlimactic and confusing due to the game over screen displaying immediately after dying. 
+One of the challenges late into development was how dying felt anticlimactic and confusing due to the game over screen displaying immediately after dying, not knowing what killed you. The player death logic was simple but relied on the player actor being destroyed, so I was concerned that there wouldn't be time to implement it. Fortunately, I got the new death sequence implemented within a day, which not only made the game feel much better but also boosted my confidence.
 
 ---
 
 ### libvox: Smoothed voxel mesh generation library (Complex game system project)
 
-[insert pics here]
+![Vox Photo 1](./media/vox_01.PNG)
+![Vox Photo 2](./media/vox_02.PNG)
 
 Github Repository (library)
 
 Github Repository (example program)
 
 Exeample program binary
+
+This was a research project for creating a library that creates a mesh from a 3D Signed Distance Field (SDF) using voxels, that preserves smooth surfaces and sharp details using a method known as Dual Contouring. The intention was for it to work for games with fully destructible terrain and to it be real time, but due to time limitations I wasn't able to get it to what I envisioned and is quite slow as a result. What's here though could easily be expanded to use multithreading or compute shaders, but that was out of the scope given the time we had.
 
 ---
 
@@ -63,5 +66,18 @@ Exeample program binary
 [Download](https://github.com/deonkoman/th06-vita/releases/)
 
 This is an unofficial homebrew Playstation Vita port of the [Touhou Koumakyou ~ the Embodiment of Scarlet Devil decompilation](https://github.com/GensokyoClub/th06/tree/portable) using vitasdk, a community-made devkit for the PS Vita, and vitaGL, an OpenGL wrapper for the PS Vita's proprietary graphics API (sceGxm). To create this port, I had to learn about Playstation Vita's filesystem, make relavent adjustments to load game assets from a convenient location and port the build system to CMake, which is formally used by vitasdk. A major issue I ran into was with the background music thread causing a crash every time it was made, which I fixed by moving it from a member function to a pure function.
+
+---
+
+### 2D physics engine
+
+[insert pics here]
+
+Github Repository
+
+Exeample program binary
+
+
+*Note: Despite the name "PhysicsSlop" internally, this is **not** vibecoded. No form of generative AI is used in any of these listed projects.*
 
 # External Links
