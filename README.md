@@ -15,9 +15,11 @@ I'm **Deon Koman**, a game programmer focusing on custom game engines in C++ and
 
 ### One-Man Protocol (Second year project)
 
-![One-Man Protocol Photo 1](./media/omp_01.jpg)
-![One-Man Protocol Photo 2](./media/omp_02.jpg)
-![One-Man Protocol Photo 3](./media/omp_03.jpg)
+<p align="center">
+<img src="./media/omp_01.jpg" alt="One-Man Protocol Photo 1" width="320">
+<img src="./media/omp_02.jpg" alt="One-Man Protocol Photo 2" width="320">
+<img src="./media/omp_03.jpg" alt="One-Man Protocol Photo 3" width="320">
+</p>
 
 [itch.io page and download](https://twuffle.itch.io/one-man-protocol)
 
@@ -28,9 +30,10 @@ As one of the programmers, I focused on implementing the **extending plant enemy
 ---
 
 ### A Toys Curse (First year project)
-
-![A Toy's Curse Photo 1](./media/toys-curse_01.png)
-![A Toy's Curse Photo 2](./media/toys-curse_02.png)
+<p align="center">
+<img src="./media/toys-curse_01.png" alt="A Toy's Curse Photo 1" width="480">
+<img src="./media/toys-curse_02.png" alt="A Toy's Curse Photo 2" width="480">
+</p>
 
 [itch.io page and download](https://siigulgames.itch.io/a-toys-curse)
 
@@ -43,9 +46,10 @@ One of the challenges late into development was how dying felt anticlimactic and
 ---
 
 ### libvox: Smoothed voxel mesh generation library (Complex game system project)
-
-![Vox Photo 1](./media/vox_01.PNG)
-![Vox Photo 2](./media/vox_02.PNG)
+<p align="center">
+<img src="./media/vox_01.PNG" alt="Vox Photo 1" width="480">
+<img src="./media/vox_02.PNG" alt="Vox Photo 2" width="480">
+</p>
 
 [Github Repository (library)](https://github.com/deonkoman/libvox/)
 
@@ -63,9 +67,11 @@ The example program uses my OpenGL program from our computer graphics unit as a 
 
 ### Touhou Koumakyou Playstation Vita port (Unofficial)
 
-![Touhou Koumakyou Vita Photo 1](./media/th06-vita_01.webp)
-![Touhou Koumakyou Vita Photo 2](./media/th06-vita_02.webp)
-![Touhou Koumakyou Vita Photo 3](./media/th06-vita_03.webp)
+<p align="center">
+<img src="./media/th06-vita_01.webp" alt="Touhou Koumakyou Vita Photo 1" width="320">
+<img src="./media/th06-vita_02.webp" alt="Touhou Koumakyou Vita Photo 2" width="320">
+<img src="./media/th06-vita_03.webp" alt="Touhou Koumakyou Vita Photo 3" width="320">
+</p>
 
 [Github Repository](https://github.com/deonkoman/th06-vita/)
 
@@ -77,7 +83,9 @@ This is an unofficial homebrew Playstation Vita port of the [Touhou Koumakyou ~ 
 
 ### 2D Physics Engine
 
-![2D Physics Photo 1](./media/physics_01.PNG)
+<p align="center">
+<img src="./media/physics_01.PNG" alt="2D Physics Photo 1" width="640">
+</p>
 
 [Github Repository](https://github.com/deonkoman/2DPhysicsEngine/)
 
